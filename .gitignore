@@ -1,0 +1,30 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== Virtual environments =====
+Mlops_project/
+env/
+venv/
+.venv/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# ===== Data (raw & heavy) =====
+data/raw/
+data/processed/
+models_artifacts/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== Streamlit =====
+.streamlit/
+
